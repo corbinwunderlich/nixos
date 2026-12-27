@@ -45,7 +45,9 @@
       ];
 
       extraConfig = ''
+        set -s set-clipboard on
         set -g allow-passthrough on
+        set -as terminal-features ",*:clipboard"
 
         set -g base-index 1
         set -g pane-base-index 1
