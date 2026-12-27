@@ -722,11 +722,11 @@
         "nixvim": "nixvim_2"
       },
       "locked": {
-        "lastModified": 1798344947,
-        "narHash": "sha256-W+2uxAMGl5ORQSxs+y8g31jZxB2sUiM1g39qUFHJMj8=",
+        "lastModified": 1798403045,
+        "narHash": "sha256-hoohRn0JHZJ8N8qVL/B9VYxSeGK+X26n5bcnESPqDSA=",
         "owner": "CorbinWunderlich",
         "repo": "neovim",
-        "rev": "e11f428b3e4f4ad4999caeb236a5302b4616b853",
+        "rev": "44425498d1e679257a871e4d9ce5f85855200d3a",
         "type": "github"
       },
       "original": {
